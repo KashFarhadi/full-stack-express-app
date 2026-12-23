@@ -32,3 +32,14 @@ Today, you're going to write server code *and* client code in the same project.
 5. If the username is taken:
    - Set the response status code to 409. *(1 point)*
    - Then send an error object describing the problem. *(1 point)*
+
+## Run it
+
+Needs Node.js 18 or later (tested with Node 24).
+
+```sh
+npm ci
+node app.js
+```
+
+Then open http://localhost:3000. Users are kept in memory and reset on restart.
